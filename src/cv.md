@@ -91,7 +91,7 @@ Work experience
   and documentation of complex legacy systems, reducing a peer engineer's onboarding time from months to three weeks.
 
 
-### DevOps Team Lead, Sandsiv Group Ltd. (2021-2025)
+### Head of DevOps, Sandsiv Group Ltd. (2021-2025)
 
 * Designed and led a company-wide GitOps transformation using ArgoCD,
   reducing deployment time from approximately one hour of manual work to five minutes of automated execution.
