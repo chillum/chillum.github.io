@@ -33,15 +33,17 @@ Core competencies
 ### Systems & Solution Architecture
 * End-to-end solution and infrastructure architecture
 * Distributed systems and high-scale data processing
+* Message brokers and asynchronous messaging (RabbitMQ)
 * Legacy system modernization and technical debt reduction
 * Performance engineering and capacity planning
 * Enterprise integrations and production systems recovery
 
+
 ### Infrastructure & Platform Engineering
-* Kubernetes, Docker, OpenShift
+* Kubernetes, Docker, OpenShift, Linux
 * AWS, GCP, Azure, OCI
 * Infrastructure as Code and GitOps
-* Terraform, ArgoCD, Helm, Kustomize
+* Terraform, Terragrunt, ArgoCD, Helm, Kustomize
 * Cloud-native infrastructure and hybrid deployments
 
 ### Reliability & Production Engineering
@@ -75,7 +77,7 @@ Core competencies
 Work experience
 ---------------
 
-### Staff DevOps, SoundHound AI (2025-2026)
+### Staff DevOps Engineer, SoundHound AI (2025-2026)
 
 * **Distributed Systems & Data Engineering:** Redesigned a failing core ingestion and ETL pipeline to continuously handle 400 RPS,
   resolving a multi-year scalability bottleneck, restoring data accuracy and system stability.
@@ -97,41 +99,50 @@ Work experience
   reducing deployment time from approximately one hour of manual work to five minutes of automated execution.
 * Introduced automated post-deployment testing, eliminating more than one hour of manual QA effort per release.
 * Architected a self-hosted on-premises installation suite for the company's product platform.
-* Led the DevOps team, including hiring, mentoring, technical planning and engineering reviews.
+* Led the in-house DevOps team, including hiring, mentoring, technical planning and engineering reviews.
+* Managed the subcontracted engineering team, later transitioning its work in-house by expanding DevOps capacity.
+  Established and mentored an experimental SRE team, providing technical leadership and guidance.
+  Coordinated third-party integration partners working with the company's product.
 * Drove technical debt reduction and modernization of engineering delivery workflows.
 
 
 ### Senior DevOps Engineer, GlobalLogic (2020-2021)
 
-* Evaluated cloud architecture options for migrating a complex on-premises OpenShift environment to AWS,
-  assessing the feasibility of running OpenShift on AWS versus adopting Amazon EKS.
-* Led the implementation of cloud-native infrastructure using Infrastructure as Code practices.
-* Designed and implemented CI/CD pipelines and cloud automation tooling.
-* Contributed to solution architecture and engineering code reviews.
+* **Cloud Architecture & Technology Evaluation:** Challenged the original plan to deploy OpenShift on AWS
+  by developing a working prototype, identifying architectural limitations and proposing Amazon EKS as an alternative.
+  Presented the findings to the customer; an independent evaluation by AWS consultants
+  later reached the same conclusion, and management selected EKS.
+* **Cloud-Native Infrastructure:** Led implementation of AWS infrastructure using Infrastructure as Code.
+* **CI/CD & Automation:** Designed and implemented CI/CD pipelines and cloud automation tooling.
+* **Technical Architecture & Reviews**: Contributed to solution architecture and engineering code reviews.
 
 
 ### Senior DevOps Engineer, Codefresh (2019-2020)
 
-* Implemented proactive monitoring and alerting systems.
+* Implemented proactive monitoring and alerting for Codefresh's SaaS platform
+  and developed monitoring capabilities enabling customers to observe their own on-premises Kubernetes clusters.
 * Aligned product-supported Windows runtimes with Microsoft Lifecycle Policy.
 
 
 ### DevOps Team Lead/Solutions Architect, Fortifier (2015-2019)
 
-* Served as solution architect for an industrial IoT startup,
-  designing and delivering the initial customer-facing solution,
-  including its infrastructure, device heartbeat and metrics collection,
-  and automated customer onboarding and provisioning.
-* Established and mentored the DevOps engineering team.
-* Owned solution and infrastructure architecture.
-* Unified development and operations workflows.
-* Led Infrastructure as Code, automation, containerization and infrastructure auditing initiatives.
+* **Industrial IoT Solution Architecture:** Owned end-to-end solution architecture for an industrial IoT startup,
+  defining the overall system architecture, selecting the technology stack and decomposing the solution
+  into implementation workstreams coordinated through development team leads. The solution included
+  a customer-side gateway integrating heterogeneous customer-owned devices, HTTPS communication
+  with the central backend, heartbeat and metrics collection, and automated customer onboarding and provisioning.
+* **Engineering Team Leadership:** Established and mentored the DevOps engineering team.
+* **DevOps Transformation:** Unified development and operations workflows.
+* **Infrastructure Modernization & Automation**: Led Infrastructure as Code, automation, containerization and infrastructure auditing initiatives.
+
 
 ### Solutions Architect, Inside Systems LLC (2012-2014)
 
-* Designed a scalable cluster solution capable of handling up to 8 GB/s of HTTP traffic,
-  covering hardware, software and infrastructure architecture.
-* Managed release cycles and high-load performance testing.
+* **High-Scale Systems Architecture:** Designed an end-to-end scalable cluster architecture
+  capable of handling up to 8 GB/s of HTTP traffic, covering hardware selection,
+  software architecture and infrastructure design.
+* **Technical Architecture & Delivery:** Owned technical design decisions, project schedules,
+  milestones and delivery commitments; coordinated release cycles and high-load performance testing.
 
 
 ### Chief Information Officer, Hot Spot (2011-2012)
@@ -145,7 +156,8 @@ Work experience
 
 * Long-standing open-source contributor since the early 2000s.
 * Contributions to Emacs, Jenkins and X.Org.
-* Maintainer of Chocolatey packages.
+* Maintainer of Chocolatey packages and Ruby gems.
+* Developer and maintainer of open-source tools in Ruby and Go.
 * Mentored developers and QA engineers outside immediate reporting structures.
 
 
